@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="glowBlue" cx="28%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#168BFF" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#080A12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="76%" cy="62%" r="55%">
+      <stop offset="0%" stop-color="#7B35FF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#080A12" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="infGrad" x1="250" y1="200" x2="950" y2="430" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#168BFF" />
+      <stop offset="50%" stop-color="#4F68FF" />
+      <stop offset="100%" stop-color="#7B35FF" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#080A12" />
+  <rect width="1200" height="630" fill="url(#glowBlue)" />
+  <rect width="1200" height="630" fill="url(#glowPurple)" />
+  <path d="M350 285C350 215 415 170 475 215L725 395C785 440 850 395 850 325C850 255 785 210 725 255L475 435C415 480 350 435 350 365" stroke="url(#infGrad)" stroke-width="22" stroke-linecap="round" opacity="0.25" />
+  <text x="600" y="305" text-anchor="middle" fill="#F5F5FA" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="700" letter-spacing="14">DEVZINITY</text>
+  <text x="600" y="368" text-anchor="middle" fill="url(#infGrad)" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="10">INFINITE INNOVATION.</text>
+</svg>
